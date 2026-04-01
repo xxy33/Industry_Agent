@@ -1,0 +1,6 @@
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.3.0
+gradio>=5.0.0
+pandas>=2.0.0
+neo4j>=5.0.0

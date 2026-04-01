@@ -1,0 +1,424 @@
+## Page 1
+
+Environmental and economic performance of sewage sludge-dominated organic solid waste management strategies from a life cycle perspective: co-treatment versus mono-treatment
+
+Binbin Liu\textsuperscript{a}, Peng Yang\textsuperscript{b, *}, Hao Zhou\textsuperscript{a, *}, Lanfeng Li\textsuperscript{a}, Jing Ai\textsuperscript{c, d}, Hang He\textsuperscript{a}, Junxia Yu\textsuperscript{e}, Weijun Zhang\textsuperscript{a, c}
+
+\textsuperscript{a} Hubei Key Laboratory of Yangtze Catchment Environmental Aquatic Science, School of Environmental Studies, China University of Geosciences, Wuhan 430074 Hubei, China
+\textsuperscript{b} School of Civil Engineering and Architecture, Northeast Electric Power University, 169, ChangChun Road, Jilin City, Jilin 132012, China
+\textsuperscript{c} National Engineering Research Center of Industrial Wastewater Detoxication and Resource Recovery, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing 100085, China
+\textsuperscript{d} Centre for Technology in Water and Wastewater, School of Civil and Environmental Engineering, University of Technology Sydney, Sydney, NSW 2007, Australia
+\textsuperscript{e} Key Laboratory of Novel Biomass-Based Environmental and Energy Materials in Petroleum and Chemical Industry, School of Chemistry and Environmental Engineering, Wuhan Institute of Technology, Wuhan 430074, China
+
+A R T I C L E I N F O
+
+A B S T R A C T
+
+Keywords:
+Organic solid waste
+Co-management and mono-management
+Life cycle assessment
+Circular economy
+Carbon emissions
+
+Synergistic advantages between organic solid wastes may facilitate a strategy shift from mono-management to co-management, while the implementation of these transformations should be considered in terms of its environmental and economic performance. This study utilized life cycle assessment and life cycle cost analysis to quantitatively assess the co-management and mono-management strategies for the incineration of sewage sludge (SS) and municipal solid waste, composting of SS and pig manure, and anaerobic digestion (AD) of SS and food waste. The results showed that co-incineration resulted in a 7.67% decrease in feasibility, whereas co-composting and co-AD demonstrated increases of 76.50% and 21.36%, respectively. Sensitivity analysis indicated that global composting was positively correlated with SS addition in co-incineration and co-AD, but negatively in co-composting. This study recommends adopting co-management methods tailored to local conditions and optimizing waste composition to guide future policy towards more sustainable and safer waste management.
+
+Abbreviations
+
+| WITPs | Wastewater treatment plants |
+|-------|-----------------------------|
+| SS    | Sewage sludge                |
+| GHG   | Greenhouse gas                |
+| AD    | Anaerobic digestion           |
+| OSW   | Organic solid waste            |
+| MSW   | Municipal solid waste         |
+| FW    | Food waste                    |
+| LCA   | Life cycle assessment          |
+| LCCA  | Life cycle cost analysis       |
+| PM    | Pig manure                     |
+| CMS   | Co-management strategy         |
+| MMS   | Mono-management strategy       |
+| FU    | Functional unit                |
+| LCI   | Life cycle inventory           |
+
+(continued)
+
+| WTE | Waste-to-energy |
+| LHV | Low heating value |
+| C/N | Carbon/Nitrogen |
+| CHP | Combined heat and power |
+| ISO | International Standards Organization |
+| NPV | Net present value |
+| ODP | Ozone depletion potential |
+| GWP | Global warming potential |
+| IR | Ionizing radiation |
+| PMFP | Fine particulate matter formation |
+| FEP | Freshwater eutrophication potential |
+| FETP | Freshwater ecotoxicity potential |
+| METP | Marine ecotoxicity potential |
+| WCP | Water consumption potential |
+| TETP | Terrestrial ecotoxicity potential |
+
+(continued on next page)
+
+* Corresponding authors.
+E-mail addresses: yangpeng326@126.com (P. Yang), zhouhao@cug.edu.cn (H. Zhou).
+
+https://doi.org/10.1016/j.resconrec.2025.108737
+Received 5 May 2024; Received in revised form 27 September 2025; Accepted 3 December 2025
+Available online 9 December 2025
+0921-3449/ © 2025 Published by Elsevier B.V.
+
+## Page 2
+
+B. Liu et al.  
+(continued)
+
+| FFP | Fossil resource scarcity |
+| SCP | Mineral resource scarcity |
+| HTC | Human carcinogenic toxicity |
+| HTC | Human non-carcinogenic toxicity |
+| HOF | Human health ozone formation potential |
+| EOFF | Ecosystem ozone formation potential |
+| TAP | Terrestrial acidification potential |
+| LU | Land use |
+| MEP | Marine eutrophication potential |
+
+1. Introduction
+
+The push towards a circular economy and the drive to enhance the environmental sustainability of industrial systems are compelling wastewater treatment plants (WWTPs) and municipal departments to increasingly prioritize sewage sludge (SS) management (MOHURD, 2023; Xiao et al., 2022a). Globally, more than 45 million tons of dried SS were generated by WWTPs in 2017 (Gao et al., 2020). In China, SS generation reached approximately 72 million tons in 2020, with projections suggesting it will 90 million tons by 2025 (Liu et al., 2023c). SS poses several environmental issues, including unpleasant odors, heavy metal contamination, and greenhouse gas (GHG) emissions (He et al., 2024; Waseem et al., 2025). However, SS also presents opportunities as a feedstock for producing green energy and resources due to its rich organic matter (Zhou et al., 2022). Therefore, given the potential for significant benefits in resource recovery and recycling from SS, as well as the opportunity to mitigate negative impacts of pollutant emissions on human health and the environment, the proper management of SS is crucial in advancing towards a more sustainable economy.
+
+Aerobic composting, incineration, and anaerobic digestion (AD) have been widely researched for their contribution to SS management and the reduction of traditional landfill associated GHG emissions (Li et al., 2023). However, each of these options has its own environmental or economic challenges. For instance, the SS composting process is less efficient at resource recovery and also contributes to global warming, primarily due to fossil energy consumption and GHG emissions (Zhou et al., 2022; Zhuang et al., 2022). Incineration of SS encounters technical and economic hurdles due to its high moisture content, necessitating pre-drying, thereby contributing to uneven regional development in its adoption (Liu et al., 2025; Wei et al., 2020). Mono-AD of SS may lead to ammonia inhibition (Nyitrai et al., 2023). Furthermore, in some regions, SS has low organic content and high sand content, which diminishes biogas production and economic efficiency (Dai et al., 2014). To address these challenges, scholars have proposed co-management methods for SS with other organic solid waste (OSW) such as manure, municipal solid waste (MSW), and food waste (FW). Gagnon et al. (2012) demonstrated that co-composing plant litter, animal manure, and SS yields a biostable soil amendment with higher available phosphorus concentrations than inorganic fertilizers, enhancing resource recovery efficiency. Nakatsuka et al. (2020) demonstrated that co-incinerating SS with MSW reduced total annual costs by 35% and annual CO₂ emissions by 1% relative to mono-incineration. Lv et al. (2025) found that the co-digestion of SS and FW significantly improves methane generation and offsets a greater amount of fossil energy. However, the comparison between mono-management and co-management strategies regarding environmental and economic impacts remains unclear for urban institutions responsible for deploying SS treatment.
+
+Life cycle assessment (LCA) and life cycle cost analysis (LCCA) are internationally recognized assessment methodologies used to evaluate the environmental and economic impacts across the entire life cycle of products, processes, or systems (Liu et al., 2021; Ilyas et al., 2021). These methodologies also help in identifying potential mitigation strategies for various systems or individual components within a system, thereby supporting companies and policymakers in promoting environmentally friendly and sustainable solutions (Lee et al., 2020). Existing LCA and LCCA studies on SS primarily focus on comparing the environmental and economic impacts of various treatment technologies (Zhou et al., 2022; Yuan et al., 2024; Tarpani and Azapagic, 2023). These studies often identify different optimal solutions due to inconsistencies in system boundaries. In addition, with the concept of coordinated solid waste management in the “Waste-Free Cities” policy (SCEO, 2019), co-processing SS with OSWs may become an important approach to SS management in the future. Nyitrai et al. (2023) determined that co-digestion in SS and FW can provide lower environmental impacts than AD with only one substrate but did not analyze economic impacts. Lin et al. (2025) and Chen et al. (2019) found that co-incineration of SS and MSW achieved significant reductions in GHG emissions and contributed positively to resource conservation compared to mono-incineration of SS. However, no studies have been conducted to compare the environmental and economic sustainability of SS-dominated OSW mono-treatment and co-treatment technologies.
+
+This study employs LCA and LCCA to quantitatively analyze and compare the environmental and economic impacts of co-management and mono-management strategies for SS-dominated OSW under various technology programs. The specific objectives were: (1) to quantitatively compare the environmental and economic performance of co-management and mono-management systems for SS-dominated OSW; (2) to elucidate the environmental and economic viability of co-management versus mono-management of SS-dominated OSW; (3) to assess the environmental impacts of different SS mixing ratios in co-management systems, as well as the economic impacts of changes in economic parameters; (4) to propose selection recommendations for OSW management, identifying circumstances that favor co-management versus mono-management.
+
+2. Materials and methods
+
+2.1. Goal and scope definition
+
+The goal of this study was to apply LCA and LCCA to characterize and evaluate the environmental performance and economic costs of co-management strategy (CMS) for SS and other OSWs. Furthermore, the potential viability will be assessed by the comparison with the mono-management strategy (MMS). The characteristics of various types of OSW were specified in Table S1. The functional unit (FU) in this study was the treatment of 1 ton of OSW.
+
+We devised three treatment and disposal technologies for SS-dominated OSW: (1) incineration of SS and MSW, (2) aerobic composting of SS and PM, and (3) liquid-AD of SS and FW, and compared the CMS of each technology with that of the MMS. The combination of three treatment and disposal technologies and two management strategies resulted in six scenarios. The composition of the functional units in these scenarios is shown in Table S2. The system boundary of each scenario started at the OSW treatment system (e.g., drying of SS, composting, etc.) and ended at which OSW was disposed or converted into useful products. Fig. 1 illustrated the system boundary for the six scenarios. We assumed that the useful products generated within each scenario could replace similar products on the market, thereby producing corresponding environmental and economic benefits. Emissions from the construction phase were not considered because previous studies have shown them to be negligible in comparison to the operational-phase (Lee et al., 2020). The temporal reference of this study is 2023 and the geographical reference is the Hubei province, China.
+
+2.2. System descriptions and inventories
+
+All lifecycle stages of the OSW treatment process were modeled in this study. Details on the modeling parameters used to quantify the life cycle inventory (LCI) are provided in Section 3 of the Supplementary information. The material and energy flows for the six management
+
+## Page 3
+
+Fig. 1. System boundaries for six SS-dominated OSW management scenarios in this study. a. Management scenarios include co-incineration of SS and MSW, co-composting of SS and PM, and co-AD of SS and FW, respectively. b. Management scenarios include mono-incineration of SS and MSW, mono-composting of SS and PM, and mono-AD of SS and FW, respectively.
+
+## Page 4
+
+scenarios are shown in Fig. S1-S3, and the LCIs are presented in Tables S10-S12. The foreground inventory data were collected through literature review. The background inventory data for relevant materials and energy sources within the system boundary were obtained from Ecoinvent 3.5 database (Table S9).
+
+2.2.1. Incineration management technology for SS and MSW
+
+SS drying employed a paddle dryer requiring electricity and steam inputs. The electricity consumption reached 0.046 kWh/kg SS (with 80% moisture content) and 0.9 kg steam/kg SS (with 80% moisture content) (Section 3.1 of the Supplementary Information) (Qi and Hong, 2023). Co-incineration of dried SS and MSW occurs in a waste-to-energy (WTE) plant's grate furnace incinerator using a 10% SS blending ratio (mass basis) to ensure incinerator stability and power generation efficiency (Zhang, 2019). The flue gases from the incinerator are treated in a "semi-dry desulfurization + activated carbon injection for dioxin adsorption + dust removal by a bag filter" unit, and then introduced into an integrated boiler for heat recovery, with efficiencies shown in Table S7. Electricity generated from heat recovery powered the system's energy requirements, with surplus exported to the grid. Electricity generation correlated with the low heating value (LHV) of waste fed into the incinerator, calculated according to Gao et al. (2014), as detailed in Section 3.7 of the Supplementary Information. Material inputs for air pollution control and estimates of stack emissions were adjusted based on Chen et al. (2018) and Doka (2013). Fly ash and non-combustible bottom ash from the incineration process were estimated at 0.02 kg and 0.10 kg per kg of waste, respectively (Xiao et al., 2022a). The fly ash underwent stabilization with a metal chelating agent before disposal in an ash landfill along with the bottom residue. The ash landfill was assumed to be sealed and separated by cement, thus allowing emissions to be ignored. It was assumed that 1.00 kg of MSW would yield 0.25 kg of leachate (Zhang, 2019), which along with wastewater from the SS drying process, was directed to the wastewater treatment facility (Section 3.4 of Supplementary information).
+
+2.2.2. Composting management technology for SS and PM
+
+In the co-composting simulation, SS and PM were mixed at a 1:1 ratio (w/w). To regulate moisture content and achieve a target carbon/nitrogen (C/N) ratio of \(\sim 25\), 250 kg of wheat straw was added per FU (Jiang et al., 2021). The initial C/N ratio governs carbon and nitrogen losses while determining the emissions of key gases (CH₄, N₂O, and NH₃), which were quantified using the Yuan et al. (2021) (Section 3.5 of the Supplementary Information). The composting process also accounted for biogenic CO₂, NOₓ, H₂S, and SO₂ emissions (Yuan et al., 2016; Qi, 2019), while consuming 28.19 kWh/ton waste for facility operation (Wang et al., 2020). Resultant humus was transported for land application, substituting synthetic fertilizers at replacement ratios of 1.96 kg NH₄NO₃ per kg of nitrogen and 2.5 kg of triple superphosphate per kg phosphorus (Pan et al., 2019). This application released N₂O and NH₃ to air, leached N and P to water, and contributed to soil heavy metal accumulation (Pan et al., 2019). All material inputs/outputs followed mass conservation principles.
+
+For mono-composting, 125 kg wheat straw was added per 500 kg SS or PM, respectively, with calculations consistent with the co-composting.
+
+2.2.3. AD management technology for SS and FW
+
+For the grinding of FW process, electricity consumption was 0.2 kWh per ton of FW (Nyitrai et al., 2023). All the liquid-AD processes of OSW were modeled using a single-phase mesophilic continuous stirred tank reactor. Water was added during the AD process to maintain the total solids content in the digester below 15% (Xiao et al., 2022b). Co-digestion was carried out with a 1:1 mixing ratio of SS and FW, assuming that the co-digestion produced biogas at a rate of 0.36 m³ per kg VS (Wang et al., 2014). For the mono-AD scenario, 0.04 kg dry NaOH kg per kg FW was also added to offset pH fluctuations due to VFA accumulation (Nyitrai et al., 2023). Biogas production rates were 0.20 m³ per kg VS for SS and 0.38 m³ per kg VS for FW in mono-digestion (Wang et al., 2014). Biogas was combusted to produce electricity and heat via combined heat and power (CHP) to meet the treatment system's energy requirements. The excess electricity was sold to the national grid, and the surplus heat was directed to the plant's heating system. The CHP engines had electrical and thermal efficiencies of 32.6% and 47.9%, respectively (Nyitrai et al., 2023) (Section 3.6.2 of the Supplementary Information). Fugitive emissions from the digester and CHP unit are as outlined in Supplementary Information (Section 3.6). A centrifuge was used to separate the digestate into the liquid and solid phases. The liquid phase underwent treatment before discharged, while the solid phase (biosolids) was composted and transported for land application. The calculations of the materials for inputs and outputs in composting and land application of biosolids are found in Supplementary Information (Section 3.5).
+
+2.3. Life-cycle assessment
+
+The International Standards Organization (ISO)-14,040 and ISO-14,044 standards were followed for the environmental LCA (ISO, 2006a; 2006b) in this study. An attributional LCA approach was used to assess resource consumption and environmental impacts during OSW treatment process. The analysis was employed using Simapro software (version 9.1, PRé Sustainability) to calculate the environmental impacts of each scenario using the ReCiPe Midpoint method. We investigated 18 typical impact categories to achieve a comprehensive understanding of environmental performance of each scenario, including air, soil, water, resource depletion, and human health, as illustrated in Table S8.
+
+2.4. Life-cycle cost analysis
+
+This study's LCCA focused on internality and externality costs, evaluated using net present value (NPV) and break-even years, within the same boundary as the LCA (formula (1)). If \(\text{NPV}_t > 0\), the technology is deemed commercially feasible in year t; negative values indicate unprofitability. The break-even years represent the first year when \(\text{NPV}_t > 0\) (Liu et al., 2023b).
+
+\[
+\text{NPV}_t = \sum_{t=1}^{t} \frac{C_t}{(1 + r)^t} - C_0 \quad (1)
+\]
+
+where: \(\text{NPV}_t\) denotes the NPV in year t, calculated based on an annual capacity of 365 tons (1 FU/d); \(i\) represents the LCCA period, i.e., 20 years; \(r\) denotes the discount rate, which was 4.35%, derived from the current interest rate for long-term loan benchmark in China; \(C_t\) denotes the cash flow in year t; \(C_0\) denotes the initial cost, i.e., \(\text{NPV}_0\).
+
+2.4.1. Internality costs
+
+Internality costs refer to the actual cash flows generated throughout the life cycle, including capital costs, operational costs, management costs, and product revenues. Calculating the internality costs per FU allows for assessing the contributions of different costs or revenues to the total cost of each scenario. Capital costs include expenses for infrastructure and equipment. Operational costs comprise energy, feedstocks, labor, and waste disposal costs. Management costs cover maintenance expenses and the depreciation of fixed assets. Economic revenues are derived from generated by grid-connected electricity and the sale of organic fertilizers. Further details are provided in Section 5 of the Supplementary Information.
+
+Depreciation of fixed assets was calculated by multiplying the capital cost by the depreciation rate. The depreciation rate was determined using the straight-line method, with the residual value of the initial cost set at 4% (formula (2)). Maintenance costs were set at 20% of the depreciated capital cost (Zhang et al., 2016).
+
+## Page 5
+
+where: \( K \) denotes the depreciation rate; \( \rho \) denotes the residual rate; and \( 20 \) denotes the equipment are expected to depreciate for 20 years.
+
+### 2.4.2. Externality costs
+
+Externality costs refer to the conversion of the environmental impacts caused by emissions of harmful substances or the use of natural resources into monetary values within the real economy (Arendt et al., 2020). These costs represent the monetization of environmental impacts and help analyze the trade-offs between different environmental and economic considerations for technology, thereby facilitating governmental decision-making regarding technology diffusion or the issuance of guidelines (Pizzol et al., 2015; Arendt et al., 2020).
+
+In this study, we employed the Chinatax<sup>RCP</sup>, a life-cycle monetization model regionalized for China and developed by Liu et al. (2023b), to perform the monetary valuation of environmental impacts. This process followed the ISO 14,008 Standard (ISO 14008, 2019). For this valuation, we used monetization factors specific to Hubei Province, as detailed in Section 3.8 of the Supplementary information. Environmental risk indicators were used to reflect environmental risks in the transition from mono-management to co-management, calculated using Equation (S7).
+
+### 2.5. Viability assessment
+
+To analyze the trade-offs between implementing CMS and MMS for SS and other OSWs, we integrated the internality costs with the externality costs and calculated their NPV<sub>20</sub>. By comparing NPV<sub>20</sub>, we can determine which strategy is more environmentally and economically viable.
+
+### 2.6. Uncertainty analysis
+
+A Monte Carlo simulation with 1000 runs was conducted to explore the possible scenario outcomes due to the uncertainty of the inventory data. The uncertainty assessment data varied by ±10% of the LCI data presented in Tables S10-S12. The results of the uncertainty analysis are represented by error bars in Fig. 2.
+
+### 2.7. Sensitivity analysis
+
+Sensitivity analyses were conducted for each co-management scenario. Specifically, these analyses included: (i) varying the mixing ratio of SS and other OSWs to assess the impact of different waste mixing ratios on environmental performance in the context of OSW co-management, and (ii) assuming \( a \pm 30\% \) change in internality costs, including capital costs, operational costs, management costs, and product revenues, to identify the main parameters affecting economic performance.
+
+### 3. Results
+
+#### 3.1. Comparison of environmental impacts for co-management and mono-management of OSW
+
+##### 3.1.1. LCA results of co-incineration and mono-incineration of OSW
+
+The mono-incineration performed better than co-incineration in terms of all impact categories except ozone layer depletion (ODP) (Fig. 2a and Tables S13 and S14). The net environmental benefits of mono-incineration for global warming potential (GWP), ionizing radiation (IR), fine particulate matter formation (PMFP), freshwater eutrophication potential (FEP), freshwater ecotoxicity potential (FETP), marine ecotoxicity potential (METP), water consumption potential (WCP), terrestrial ecotoxicity potential (TETP), fossil fuel scarcity (FFP), mineral resource scarcity (SOP), human carcinogenic toxicity (HTC), and human non-carcinogenic toxicity (HTnc) were 1–2.5 times greater than those of co-incineration. For human health ozone formation potential (HOFP) and ecosystem ozone formation potential (EOFP), co-incineration (6.71E-01 kg NO<sub>x</sub> eq and 6.70E-01 kg NO<sub>x</sub> eq,
+
+## Page 6
+
+respectively) were 1 order of magnitude higher than those of mono-  
+incineration (1.87E-02 kg NOₓ eq and 1.74 E-02 kg NOₓ eq, respec-  
+tively). This was due to the higher net energy return from mono-  
+incineration of MSW, which offset a greater amount of fossil energy  
+and minimized the environmental burden of emissions. This contrasts  
+with the findings of Wang et al. (2013). The differing outcomes were  
+attributed to the varying mixing ratios of SS and MSW during the  
+incineration process, which affect the substrate's LHV and significantly  
+influence electricity generation. SS with higher moisture content has a  
+lower LHV, leading to reduced electricity generation from  
+mono-incineration (Gao, 2014; Qiao, 2022). As shown in Fig. 2b, for the  
+incineration scenarios, incineration process and wastewater treatment  
+process were the main contributors to environmental burden, due to  
+direct emissions of pollutants and indirect emissions resulting from the  
+consumption of chemicals such as sodium hydroxide and glucose. Direct  
+emissions contributed the most for GWP of co-incineration and  
+mono-incineration, accounting for 62.6 % and 72.1 %, respectively.  
+Moreover, for most impact categories, the wastewater treatment process  
+associated with co-incineration had a greater environmental burden  
+than mono-incineration, primarily due to the increased chemicals  
+needed to control the quality of leachate effluent.  
+
+3.1.2. LCA results of co-composting and mono-composting of OSW  
+Co-composting demonstrated better environmental performance  
+than mono-composting across most impact categories. In both co-  
+composting and mono-composting, there was a net environmental  
+benefit in terms of IR, FETP, METP, TETP, FFP, and SOP (Tables S15 and  
+S16). These environmental benefits reflect a key feature of both com-  
+posting strategies, namely their significant potential for reducing the use  
+of synthetic fertilizers. For GWP, co-composting resulted in 154.79 kg  
+CO₂ eq per FU, leading to an 8.1 % reduction in CO₂ compared to mono-  
+composting. This reduction was due to lower emissions of nitrogen-  
+related pollutants during the co-composting process, which increased  
+the retention of nutrients in the humus (Sevik et al., 2018; Yuan et al.,  
+2021). As a result, more fertilizer offsets were achieved during land  
+application, further reducing the global warming impact. Fig. 2c illus-  
+trates that off-gas emissions from the composter contributed the most to  
+GWP, PMFP, and terrestrial acidification potential (TAP), accounting for  
+about 56.6 %–71.4 %, which is similar to the findings of previous  
+studies evaluating composting (Jiang et al., 2021; Becker et al., 2017).  
+For land use (LU) and WCP, wheat straw addition was the predominant  
+contributor, accounting for 94.4 % and 96.6 %, respectively. The likely  
+due to the substantial consumption of land and water resources during  
+the wheat production process.  
+
+3.1.3. LCA results of co-AD and mono-AD of OSW  
+The LCA results showed that the environmental performance of co-  
+AD was significantly better than that of mono-AD (Tables S17 and  
+S18). Both AD scenarios resulted in net environmental benefits across 14  
+environmental categories (except for GWP, ODP, marine eutrophication  
+potential (MEP), WCP, TAP, LU, and HTC). The net environmental  
+benefits of co-AD were 1.1–2.8 times higher than those of mono-AD. This  
+was mainly due to the synergistic effect of co-digestion of SS and FW,  
+which increased biogas production by 23.2 % and net energy production  
+by 18 %, thereby offsetting a greater amount of fossil energy and miti-  
+gating environmental impacts. The GWP per FU in co-AD and mono-AD  
+was 73.2 kg CO₂ eq and 94.29 kg CO₂ eq, respectively. This impact was  
+dominated by GHG emissions from the wastewater treatment process,  
+accounting for about 43.7 % and 45.8 % of the total environmental  
+burden. Chemical additions in the wastewater treatment process were  
+the main contributors to toxicity impacts (FETP, TETP, METP, HTC, and  
+HTNC), followed by electricity consumption in the biosolids composting  
+process. These findings are consistent with our previous study (Liu et al.,  
+2023a). The environmental benefits of land application of biosolids as  
+fertilizer were significant, offsetting 1.86 % to 30.48 % of the environ-  
+mental burden of each AD scenario. Based on this, we compared land  
+application of biosolids to incineration and landfilling, concluding that  
+land application is preferable for biosolids management, as the latter  
+two produce additional environmental burdens. These align with those  
+of Nyitrai et al. (2023). Results and discussion of the environmental  
+impacts of biosolids management can be found in the Supplemental  
+Information (Section 4.2).  
+
+3.2. Comparison of economic performance for co-management and  
+mono-management of OSW  
+
+3.2.1. Internality costs of co-management and mono-management of OSW  
+
+3.2.1.1. Incineration. Fig. 3a shows the higher viability of co-  
+incineration compared to mono-incineration. While the difference in  
+revenues between co-incineration and mono-incineration was not sig-  
+nificant, the total cost of the former was 16.3 % lower than the latter,  
+attributed to capital cost. When SS and MSW were mono-incinerated,  
+the capital costs increased by 19.8 %. The operational costs of co-  
+incineration and mono-incineration were $8.62 and $9.01, respec-  
+tively, primarily driven by feedstock costs, accounting for 40.9 % at  
+$3.53 and 42.0 % at $3.79, respectively, followed by energy, labor, and  
+waste disposal costs (Fig. S4 and Table S25). The NPV₂₀ was -$40,900  
+and -$80,900 for co-incineration and mono-incineration, respectively,  
+indicating that WTE plants could not break even in 20 years, even with  
+co-incineration. Therefore, further measures should be considered to  
+improve the economic viability of urban WTE plants and facilitate the  
+effective implementation of this technology.  
+
+3.2.1.2. Composting. There was little difference in the total cost of the  
+two composting scenarios. Operational costs were the primary expense  
+in the composting process, accounting for about 72 % of the total cost,  
+with feedstock costs from wheat straw making up 76 %, equivalent to  
+$19.53. The NPV₂₀ of co-composting was slightly higher than that of  
+mono-composting, at -$66,646 and -$68,942, respectively. This was due  
+to the capital cost and operational costs significantly outweighing rev-  
+enues. Therefore, measures such as waste disposal subsidies or raising  
+the sales price of composted products may help composting plants that  
+are unable to “make ends meet”.  
+
+3.2.1.3. AD. Land application following AD is considered one of the  
+most cost-effective biological treatments for OSW, providing dual  
+financial benefits: generating renewable energy through biogas pro-  
+duction and producing organic fertilizer from composted biosolids  
+(Wainaina et al., 2020). Our findings further support this conclusion.  
+The NPV₂₀ of co-AD and mono-AD was $50,403 and $23,994, respec-  
+tively, with break-even points occurring within 12 and 15 years,  
+respectively. In terms of total cost, operational costs were the main  
+contributor, accounting for about 43 %, followed by management cost  
+(about 31 %) and capital cost (about 27 %). The total revenues of co-AD  
+and mono-AD were $73.84/t and $69.97/t, respectively, mainly from  
+the sale of organic fertilizer, accounting for about 74.8 % and 79.8 %,  
+respectively.  
+
+3.2.2. Externality costs of environmental impacts of co-management and  
+mono-management of OSW  
+Table S26 and Fig. 3b display the externality costs of environmental  
+impacts for each scenario. It is clearly visible that externality costs  
+related to water quality contributed the most to the incineration and AD  
+scenarios, dominated by FETP, which accounted for about 70.5 %–71.4  
+% and 53.0 %–53.8 %, respectively. In contrast, soil quality impacts  
+contributed the most to the composting scenarios, dominated by TETP,  
+which accounted for about 107.5 %–130.7 %. It is important to note  
+that externality costs are highly dependent on the monetization factor,  
+which varies considerably across environmental impacts (Arendt et al.,  
+2020). For instance, although the ODP of co-incineration was lower than
+
+## Page 7
+
+that of mono-incineration, the total externality cost of the former surpassed that of the latter due to the significantly smaller monetization factor for ODP compared to FETP, at $2.24 and $18.07, respectively. The externality costs for the GWP associated with incineration technology were negative, indicating that incineration generates electricity with positive carbon revenue. Consequently, WTE plants can participate in the China Certified Emission Reduction (CCER) program, which enhances economic viability and supports the goals of “carbon peaking and carbon neutrality” (MEE, 2023). Fig. 3c presents the environmental risks resulting from the transition of OSW management from MMS to CMS. Co-incineration increased environmental risks, whereas co-composting reduced environmental risks, particularly in terms of water quality indicators, mainly due to FETP. Co-AD significantly mitigated environmental risks associated with human health, as co-digestion increased energy generation, thereby offsetting the environmental impacts of human toxicity indicators (HTc and HTnc).
+
+3.3. Viability assessment of CMS versus MMS for each SS-dominated OSW management technology
+
+To comprehensively evaluate the environmental and economic impacts of OSW management strategies, we incorporated the externality costs of environmental impacts into the NPV<sub>20</sub> calculation (Table S25). Alter considering both internality and externality costs, the viability of
+
+## Page 8
+
+all technologies is significantly improved. This indicates that the environmental credits gained from stringent environmental policies may offset the economic losses associated with them, especially for incineration technology. Additionally, mono-incineration is more viable than co-incineration (with a 7.67 % increase), while co-composting is more viable than mono-composting (with a 76.50 % increase). Similarly, co-AD is more viable than mono-AD (with a 21.36 % increase).
+
+3.4. Sensitivity analyses of environmental impacts and economic parameters for CMS
+
+3.4.1. Impact of mixing ratio of CMS of OSW
+As mentioned above, the CMS for SS and other OSW results in a synergistic effect, significantly altering resource recovery efficiency. Therefore, we used LCA to assess the environmental impacts of different mixing conditions of SS and other OSW, aiming to derive an optimized model for their co-management. We considered the most common mixing ratios reported in previous studies: (1) SS blending at 5 %, SS blending at 10 % (baseline), SS blending at 15 %; (2) SS: PM=1:3, SS: PM=1:1 (baseline), SS: PM= 3:1; and (3) SS: FW=1:2, SS: FW=1:1 (baseline), and SS: FW= 2:1 (Lin and Ma, 2012; Shi and Xu, 2023b). The LCI and LCA results are presented in Section 4 of Supplementary Information. From a perspective of the entire life cycle, significant changes in the environmental impacts of various management techniques occur when the mixing ratios of SS and other OSW change under co-management strategies.
+
+3.4.1.1. Incineration. Fig. 4a illustrates that co-incineration of SS with MSW provides more environmental benefits than others when the mixing ratio is 5 %: 95 %. For GWP, the three mixing ratios resulted in negative carbon emissions per FU of 218.75 kg CO₂ eq, 190.74 kg CO₂ eq, and 130.36 kg CO₂ eq, respectively. Moreover, increasing SS from 5 % to 10 % led to a 104.12 % increase in LU and a 227.54 % increase in TAP compared to a 5 % SS addition. Further increasing SS to 15 % resulted in increases of 123.45 % in ODP, 115.57 % in MEP, and 526.92 % in LU. These changes were mainly due to the higher co-incineration rate, which resulted in a lower LHV of the substrate and reduced electricity generation during incineration. The electricity generated from incineration was 358.83 kWh, 351.71 kWh, and 312.61 kWh for the SS additions of 5 %, 10 %, and 15 %, respectively.
+
+3.4.1.2. Composting. As the addition of SS increased in co-composting, the GWP per FU gradually decreased, reaching 158.75 kg CO₂ eq, 154.64 kg CO₂ eq, and 148.19 kg CO₂ eq, respectively. The primary
+
+Fig. 4. Comparison of the environmental impacts of different mixing ratios for a. Co-incineration, b. co-composting, and c. Co-AD. When the values are in the range of <1, =1, and >1, they are defined as the gradual deterioration of environmental performance.
+
+## Page 9
+
+reason for the reduction is the high carbon and nitrogen content in PM. Although this increases GHG emissions during the composting and land application processes, it also produces more fertilizer substitutes, thereby offsetting a greater portion of the environmental impacts. Additionally, the heavy metals in SS and PM were the main contributors to the toxicity impacts of the land application process. As the SS addition increased, it led to an increase in toxic effects. For instance, the HTC for the 1:1 and 3:1 SS/PM ratios were 12.8 and 23.9 times higher than that of the 1:3 ratio.
+
+3.4.1.3. AD. SS and FW with a mixing ratio of 1:2 demonstrated superior environmental performance than other ratios (Fig. 4c). This improvement is attributed to increased biogas production as the amount of SS added decreased, effectively offsetting more environmental burden. This finding aligns with Kumari and Chandel (2023), who co-digested SS and FW with feeding ratios of 20: 80, 40: 60, 60: 40, and 80: 20, resulting in methane yields of 267, 298, 353, and 287 mL/g VS, respectively. In our study, the GWP offset by electricity and heat generated from the CHP process was 223 kg CO₂ eq, 179 kg CO₂ eq, and 125 kg CO₂ eq, respectively. Furthermore, the HTC reduction for the mixing ratio of 1:2 was 56.8 % and 77.4 % compared to the 1:1 and 2:1 ratio, respectively.
+
+3.4.2. Impact of economic factors for NPV₂₀ of CMS
+
+Fig. 5 demonstrates the sensitivity analysis results of NPV₂₀ based on variations in capital, management, and operational costs, and product revenues. In response to a 30 % change in capital cost, co-incineration exhibited high sensitivity, with a variation of 55.6 % in NPV₂₀. Both co-composting and co-AD showed sensitivity to operational costs, with variations of 60.1 % and 63.4 %, respectively, primarily influenced by the feedstock cost of wheat straw. Co-incineration and co-composting demonstrated strong sensitivity to by-product revenues at 93.5 % and 57.9 %, respectively. Co-AD was highly sensitive to variations in electricity (57.8 %) and fertilizer revenues (130.8 %), with fertilizer prices having a particularly pronounced impact due to their higher selling price. In summary, compared to other technologies, co-AD showed greater sensitivity to fertilizer revenues. This highlights that fluctuations in fertilizer market prices may significantly impact the economic viability of AD-land application technologies.
+
+4. Discussion
+
+4.1. Recommendations for selection of OSW management strategy
+
+From our findings, co-management for OSW is crucial for reducing in waste management costs and increasing energy/resource recovery efficiency. Therefore, waste treatment plants with excess incineration, composting, and AD capacity can accept other OSWs. In addition, in some areas, SS is characterized by low organic matter content and high sand content, which makes co-management more likely to result in the resourceful use of SS (Dai et al., 2014). Specifically, for the co-incineration of SS with MSW, co-composting of SS with PM, and co-AD of SS with FW, the mixing ratios of 5 %:95 %, 3:1 and 1:2, respectively, provide better environmental benefits compared to other ratios.
+
+4.2. Process optimization for OSW management
+
+Based on the environmental LCA, we identified that chemicals consumption during the OSW management process constitutes a major contribution to environmental impacts, alongside direct emissions, particularly in chemical-intensive processes. For instance, in the co-incineration of SS with MSW, increased wastewater leads to higher chemical usage, significantly contributing to the overall environmental burden in the wastewater treatment. In the composting of SS and PM, the addition of wheat straw consumes substantial amounts of water and land resources during upstream production, which contributes notably WCP and LU impacts. Similarly, in the AD of SS and FW, chemicals used in wastewater treatment are a major source of toxic impacts. Therefore, employing chemicals not only to meet increasingly stringent pollutant emission standards but also to precisely control their dosage based on material flows in OSW management processes. Additionally, the use of environmentally friendly chemicals should be considered (Sarvepalli et al., 2025).
+
+In LCCA that excludes externality costs, incineration and composting technologies incur net costs, primarily driven by capital and operational expenses, respectively. In a market economy, mitigating these economic burdens is challenging, especially when they are borne solely by upstream waste management units, limiting the widespread adoption of these technologies. However, incineration of OSW for electricity production can help reduce dependence on fossil fuels, partially addressing the current global fuel and energy crisis (Nakatsuka et al., 2020). Similarly, composting OSW yields organic fertilizers that can substitute synthetic fertilizers, helping alleviate the “phosphorus” crisis (Sena and Hicks, 2018). To address these challenges, the government has implemented policies such as waste disposal subsidies, renewable energy incentives (MOF, 2020), and support for carbon reduction projects participating in the CCER to generate carbon credits (MEE, 2023). Fig. SS illustrates that the NPV₂₀ of co-incineration and co-composting increases linearly with the waste disposal subsidy rising from \(50/t\) to \(27.9/t\). For WTE and composting plants, a subsidy price of at least \(13.95/t\) is recommended to generate revenue by years 16 and 17.
+
+4.3. Research limitations
+
+The main limitations of this study are summarized below. Firstly, due to constraints within the software database, the background data for chemicals and materials did not reflect the Chinese context. Additionally, the organic matter content of SS varies significantly across different regions, as do the monetization factors for environmental impacts, which may lead to subtle differences in the results of LCA and LCCA. Despite these limitations, our assessment provides decision-makers with a comprehensive evaluation, delivering valuable insights into the sustainable development and climate change mitigation potential of OSW. Furthermore, this study plays a crucial role in promoting the implementation of circular economy strategies and robustly supports the “resources-products-renewable resources” closed-loop economic model.
+
+5. Conclusions
+
+This study systematically examined the environmental and economic performance of co-management and mono-management strategies for SS-dominated OSW, offering recommendations for strategy selection
+
+## Page 10
+
+and optimization. Key conclusions include:  
+
+(1) LCA results indicated that mono-inerration exhibited better environmental performance than co-inerration for most environmental impacts, while composting and AD showed the opposite trend.  
+(2) Mono-inerration demonstrated 7.67 % higher viability compared to co-inerration. Conversely, co-composting and co-AD showed significant viability improvements of 76.50 % and 21.36 %, respectively.  
+(3) GWP was positively correlated with SS addition in co-inerration and co-AD, but inversely related in co-composting. Co-AD was found to be particularly sensitive to product revenue compared to other technologies.  
+(4) Precise control of chemical addition based on material flows would help to reduce the environmental impacts of OSW management. A waste subsidy of \(13.95 per ton could achieve breakeven for both co-inerration and co-composting.  
+
+### CRediT authorship contribution statement  
+
+Binbin Liu: Writing – original draft, Visualization, Software, Methodology, Investigation, Formal analysis, Data curation, Conceptualization. Peng Yang: Writing – review & editing, Validation, Resources, Methodology, Conceptualization. Hao Zhou: Writing – review & editing, Methodology, Conceptualization. Lanfeng Li: Investigation. Jing Ai: Investigation. Hang He: Visualization. Junxia Yu: Resources. Weijun Zhang: Writing – review & editing, Validation, Resources, Methodology, Conceptualization.  
+
+### Declaration of competing interest  
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.  
+
+### Acknowledgements  
+
+This work was supported by the National Natural Science Foundation of China (No. 52122010, No. 52030003), and the Science-based Advisory Program of The Alliance of National and International Science Organizations for the Belt and Road Regions (Grant No. ANSO-SBA-2023-01).  
+
+### Supplementary materials  
+
+Supplementary material associated with this article can be found, in the online version, at doi:10.1016/j.resconrec.2025.108737.  
+
+### Data availability  
+
+Data will be made available on request.  
+
+### References  
+
+Arendt, R., Till, M.B., Masaharu, M., Vanessa, B., Matthias, F., 2020. Comparison of different monetization methods in LCA: a review. Sustainability 12, 10493. https://doi.org/10.3390/su122410493. Becker, A.M., Yu, K., Stadler, L.B., Smith, A.L., 2017. Co-management of domestic wastewater and food waste: a life cycle comparison of alternative food waste diversion strategies. Bioresour. Technol. 223, 131–140. https://doi.org/10.1016/j.biortech.2016.10.031. Chen, G., Wang, X., Li, J., Yan, B., Wang, Y., Wu, X., Velichkova, R., Cheng, Z., Ma, W., 2019. Environmental, energy, and economic analysis of integrated treatment of municipal solid waste and sewage sludge: a case study in China. Sci. Total Environ. 647, 1433–1443. https://doi.org/10.1016/j.scitotenv.2018.08.104. Chen, H., Yan, X., Xu, R., Yuan, X., Yang, Q., Peng, J., Ren, M., 2018. Impact of municipal sludge blending on pollutant emissions from flue gas of domestic waste incineration facilities. J. Saf. Environ. 18, 722–766 (in Chinese).  
+
+Dai, X., Zhao, Y., Sha, C., Dai, L., Dong, B., 2014. Investigation on the status and causes of sludge sand content of wastewater treatment plants in China. Water Wastewater Eng. 40, 75–79 (in Chinese).  
+Doka, G., 2013. Updates to Life Cycle Inventories of Waste Treatment Services - Part II: Waste Incineration. Doka Life Cycle Assessments, Zurich.  
+Gagnon, B., Demers, I., Ziadi, N., Chantigny, M.H., Parent, L.-É., Forge, T.A., Larney, F.J., Buckley, K.E., 2012. Forms of phosphorus in composts and in compost-amended soils following incubation. Can. J. Soil Sci. 92, 711–721. https://doi.org/10.4141/cjss2012-032.  
+Gao, 2014. Analysis on the ratio of multifuel combustion from commissioning system of municipal waste and semi-dry municipal modified sludge co-incineration (in Chinese).  
+Gao, N., Kamran, K., Quan, C., Williams, P.T., 2020. Thermochemical conversion of sewage sludge: a critical review. Prog. Energy Combust. Sci. 79, 100843. https://doi.org/10.1016/j.pecs.2020.100843.  
+He, D., Zhu, T., Sun, J., Pan, X., Li, J., Luo, H., 2024. Emerging organic contaminants in sewage sludge: current status, technological challenges and regulatory perspectives. Sci. Total Environ. 955, 177234. https://doi.org/10.1016/j.scitotenv.2024.177234.  
+Ilyas, M., Kassa, F., Darun, M., 2021. Life cycle cost analysis of wastewater treatment: a systematic review of literature. J. Clean. Prod. 310, 127549. https://doi.org/10.1016/j.jclepro.2021.127549.  
+ISO 2006a. ISO 14040. Environmental Management - Life Cycle Assessment - Principles and Framework. International Organisation on Standardisation (ISO), Geneva.  
+ISO 2006b ISO 14044. Environmental Management - Life Cycle Assessment - Requirements and Guidelines. International Organisation on Standardisation (ISO), Geneva.  
+ISO 2019. ISO 14008. Environmental Management - Monetary Valuation of Environmental Impacts and Related Environmental Aspects. International Organisation on Standardisation (ISO), Geneva.  
+Jiang, Z., Zheng, H., Xing, B., 2021. Environmental life cycle assessment of wheat production using chemical fertilizer, manure compost, and biochar-amended manure compost strategies. Sci. Total Environ. 760, 143342. https://doi.org/10.1016/j.scitotenv.2020.143342.  
+Kumari, M., Chandel, M.K., 2023. Anaerobic Co-digestion of sewage sludge and organic fraction of municipal solid waste: focus on mix ratio optimization and synergistic effects. J. Environ. Manag. 345, 118821. https://doi.org/10.1016/j.jenvman.2023.118821.  
+Lee, E., Oliveira, D.S.B.L., Oliveira, L.S.B.L., Jimenez, E., Kim, Y., Wang, M., Ergas, S.J., Zhang, Q., 2020. Comparative environmental and economic life cycle assessment of high solids anaerobic co-digestion for biosolids and organic waste management. Water Res. 171, 115443. https://doi.org/10.1016/j.watres.2019.115443.  
+Li, L., Li, J., Li, Y., Luo, J., Wang, Y., Wang, X., 2023. Perspective of waste to energy and fuel with negative emission potential: smart environmental and techno-economic analysis. Energy Fuels 19, 14556–14573. https://doi.org/10.1021/acs.energfuels.3c02109.  
+Lin, H., Ma, X., 2012. Simulation of co-incineration of sewage sludge with municipal solid waste in a grate furnace incinerator. Waste Manag. 32, 561–567. https://doi.org/10.1016/j.wasman.2011.10.032.  
+Lin, Y., Liu, H., Wei, G., Li, T., Han, Q., Liu, Z., Su, X., Chen, Y., 2025. Preparation of sludge derived fuels for co-incineration in waste incinerators: industrial tests and life cycle assessment. Sustainable production and consumption. 59, 99–111. https://doi.org/10.1016/j.spc.2025.08.004.  
+Liu, B., Zhou, H., Li, L., Ai, J., He, H., Yu, J., Li, P., Zhang, W., 2023a. Environmental impact and optimization suggestions of pig manure and wastewater treatment systems from a life cycle perspective. Sci. Total Environ. 905, 167262. https://doi.org/10.1016/j.scitotenv.2023.167262.  
+Liu, F., Liu, H., Yang, N., Wang, L., 2021. Comparative study of municipal solid waste incinerator fly ash reutilization in China: environmental and economic performances. Resour. Util. 2021, 105541. https://doi.org/10.1016/j.resour.2021.105541.  
+Liu, F., Xin, L., Tang, H., Qin, Y., Zhang, L., Dong, X.Y., Zhang, Y., Wu, W.X., Wang, L., 2023b. Regionalized life-cycle monetization can support the transition to sustainable rural food waste management in China. Nat. Food 4, 797–809. https://
+
+## Page 11
+
+Pan, Y., Wang, X., Ren, Z., Hu, C., Liu, J., Butler, D., 2019. Characterization of implementation limits and identification of optimization strategies for sustainable water resource recovery through life cycle impact analysis. Env. Int. 133, 105266. https://doi.org/10.1016/j.envint.2019.105266. Pizzol, M., Weidema, B., Brandão, M., Osset, P., 2015. Monetary valuation in Life cycle assessment: a review. J. Clean. Prod. 86, 170–179. https://doi.org/10.1016/j.jclepro.2014.08.007. Qi, S., Hong, G., 2023. Discussion on the co-encineration process with municipal sludge in the waste to energy process. Water & Wastewater Eng. 49, 50–55 (in Chinese). Qi, X., 2019. Study on comparation of environmental impacts of typical residual sludge treatment and disposal methods based on life cycle assessment (in Chinese). Qiao, X., 2022. Study on technology of Co-encineration of sludge in waste incineration plant. China Resour. Compr. Util. 5, 70–73 (in Chinese). Sarvepalli, M., Kairamkonda, M., Khatoon, U., Ramachandvarapu, A., Godishala, V., Velidandi, A., 2025. Transforming lignocellulosic based waste into nanomaterials for sustainable wastewater treatment: a comprehensive review of synthesis, environment, techno-economic and regulatory considerations. Inorg. Chem. Commun. 181, 115284. https://doi.org/10.1016/j.jcomcc.2025.115284. Sena, M., Hicks, A., 2018. Life cycle assessment review of struvite precipitation in wastewater treatment. Resour. Cervej. 139, 194–204. https://doi.org/10.1016/j.resconrec.2018.08.009. Ševik, F., Tosun, İ., Ekinci, K., 2018. The effect of FAS and C/N ratios on co-compositing of sewage sludge, dairy manure and tomato stalks. Waste Manag. 80, 450–456. https://doi.org/10.1016/j.wasman.2018.07.051. Shi, Y., Xu, J., 2023b. A multi-objective approach to kitchen waste and excess sludge codigestion for biomethane production with anaerobic digestion. Energy 262, 125243. https://doi.org/10.1016/j.energy.2016.07.089. Tarpani, R., Azapagic, A., 2023. Life cycle sustainability assessment of advanced treatment techniques for urban wastewater reuse and sewage sludge resource recovery. Sci. Total Environ. 869, 161771. https://doi.org/10.1016/j.scitotenv.2023.161771. Wainaina, S., Awasthi, M.K., Sarsaiya, S., Chen, H., Singh, E., Kumar, A., Ravindran, B., Awasthi, S.K., Liu, T., Duan, Y., Kumar, S., Zhang, Z., Taherzadeh, M.J., 2020. Resource recovery and circular economy from organic solid waste using aerobic and anaerobic digestion technologies. Bioresour. Technol. 301, 122778. http://doi-org.s.webvpn.cug.edu.cn:8118/10.1016/j.biortech.2020.122778. Wang, N., Shih, C., Chiueh, P., Huang, Y., 2013. Environmental effects of sewage sludge carbonization and other treatment alternatives. Energies 6, 871–883. https://doi.org/10.3390/en6020871. Wang, Y., Zhao, M., Ruan, W., 2014. Synergistic effect of anaerobic co-digestion of food waste and excess sludge. Chin. J. Environ. Eng. 8, 2536–2542 (in Chinese).
+
